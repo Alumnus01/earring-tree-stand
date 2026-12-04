@@ -1,0 +1,9 @@
+solid earring_tree
+  facet normal -0.995185 -0.098017 0.000000
+    outer loop
+      vertex -50.000000 0.000000 -4.000000
+      vertex -49.039265 -9.754516 4.000000
+      vertex -50.000000 0.000000 4.000000
+    endloop
+  endfacet
+endsolid earring_tree
