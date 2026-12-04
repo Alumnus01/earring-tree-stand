@@ -1,2 +1,18 @@
-# earring-tree-stand
-3D printable earring tree stand for wife (STL, 3MF, GLB)
+# Подставка-дерево под серьги
+
+3D-модель для печати на 3D-принтере.
+
+## Скачивание STL
+
+Файл STL находится в виде base64 в файле `earring_tree.stl.b64`.
+
+1. Скачайте `earring_tree.stl.b64` из репозитория.
+2. Декодируйте:
+
+```bash
+base64 -d earring_tree.stl.b64 > earring_tree.stl
+```
+
+Готово к печати. Размеры: основание Ø100 мм, высота ~128 мм.
+
+Модель watertight, подходит для слайсера.
